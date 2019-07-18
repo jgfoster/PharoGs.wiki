@@ -1,0 +1,1 @@
+* `1e3` is a `SmallDouble` in GemStone and an `Integer` in Pharo.
